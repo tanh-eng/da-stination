@@ -1,0 +1,239 @@
+{
+  "general": {
+    "title": "Đà-Stination",
+    "header_logo": "./assets/logo.png",
+    "email": "dastination@gmail.com",
+    "hotline": "0968 932 176",
+    "location": "Đà Nẵng, Việt Nam"
+  },
+  "slide1": {
+    "hero": {
+      "subtitle": "Board game Văn hóa & Giáo dục",
+      "title_part1": "Thu thập ",
+      "title_part2": "tinh hoa,",
+      "title_part3": "thăng hoa ",
+      "title_part4": "văn hóa.",
+      "description": "Đà-Stination là board game giáo dục lấy cảm hứng từ các làng nghề truyền thống Đà Nẵng. Người chơi thu thập nguyên liệu, sản xuất thủ công, vượt qua thử thách và khám phá lịch sử, văn hóa sáu làng nghề nổi tiếng.",
+      "btn_explore": "Khám phá thêm",
+      "btn_order": "Đặt hàng",
+      "bg_image": "./assets/s1_hero_bg_01.jpg",
+      "mockup_image": "./assets/s1_hero_mockup_02.png"
+    },
+    "about": {
+      "title": "Về Đà-Stination",
+      "question": "Đà-Stination là gì?",
+      "subtitle": "Một hành trình văn hóa qua board game",
+      "description1": "Đà-Stination là board game giáo dục lấy cảm hứng từ các làng nghề truyền thống của Đà Nẵng. Qua lối chơi, người chơi thu thập nguyên liệu, sản xuất thủ công, vượt qua thử thách và tìm hiểu về lịch sử, văn hóa, giá trị của sáu làng nghề truyền thống nổi tiếng.",
+      "why_title": "Tại sao dự án ra đời?",
+      "why_description": "Chúng tôi tạo ra Đà-Stination để bảo tồn và lan tỏa giá trị văn hóa làng nghề truyền thống vùng miền Trung, đưa những câu chuyện lịch sử vào trải nghiệm chơi game hấp dẫn và gần gũi.",
+      "image": "./assets/s1_about_intro_03.jpg",
+      "values": [
+        {
+          "icon": "./assets/s1_value_edu_04.svg",
+          "title": "Giá trị giáo dục",
+          "desc": "Người chơi học về lịch sử, địa lý, và văn hóa các làng nghề thông qua cơ chế chơi tương tác, khuyến khích tư duy chiến lược và làm việc nhóm."
+        },
+        {
+          "icon": "./assets/s1_value_cult_05.svg",
+          "title": "Giá trị văn hóa",
+          "desc": "Trò chơi tôn vinh di sản thủ công Việt Nam, kết nối thế hệ trẻ với truyền thống nghìn năm của quê hương một cách tự nhiên và đầy cảm hứng."
+        },
+        {
+          "icon": "./assets/s1_value_target_06.svg",
+          "title": "Đối tượng người chơi",
+          "desc": "Phù hợp cho gia đình, học sinh, sinh viên, du khách và những người yêu văn hóa Việt Nam muốn khám phá di sản qua lăng kính hiện đại."
+        }
+      ]
+    },
+    "box_content": {
+      "title": "Bên trong hộp game",
+      "subtitle": "Có gì trong board game?",
+      "description": "Tất cả thành phần bạn cần cho một hành trình văn hóa trọn vẹn",
+      "groups": [
+        {
+          "title": "Bàn cờ",
+          "items": ["Bàn cờ"]
+        },
+        {
+          "title": "Sổ tay & Thẻ bài",
+          "items": [
+            "Brochure luật chơi",
+            "Bộ thẻ làng nghề",
+            "Bộ thẻ nguyên liệu",
+            "Bộ thẻ quyền năng",
+            "Bộ thẻ sự kiện"
+          ]
+        },
+        {
+          "title": "Phụ kiện & Tiền tệ",
+          "items": [
+            "Xúc xắc",
+            "Token người chơi",
+            "Token tiền"
+          ]
+        },
+        {
+          "title": "Vật phẩm",
+          "items": [
+            "Token sản phẩm"
+          ]
+        }
+      ],
+      "images": [
+        "./assets/s1_box_grid_07.jpg",
+        "./assets/s1_box_grid_08.png",
+        "./assets/s1_box_grid_09.jpg",
+        "./assets/s1_box_grid_10.jpg"
+      ]
+    },
+    "reasons": {
+      "title": "Tại sao chọn Đà-Stination?",
+      "subtitle": "Hơn cả một trò chơi — đây là cầu nối văn hóa",
+      "image": "./assets/s1_reason_why_11.jpg",
+      "items": [
+        {
+          "title": "Học văn hóa qua trò chơi",
+          "desc": "Khám phá lịch sử và di sản làng nghề truyền thống qua cơ chế chơi hấp dẫn, dễ nhớ và đầy cảm hứng."
+        },
+        {
+          "title": "Phù hợp gia đình và học sinh",
+          "desc": "Luật chơi đơn giản, linh hoạt, phù hợp mọi lứa tuổi từ học sinh đến người lớn."
+        },
+        {
+          "title": "Hỗ trợ giáo dục du lịch",
+          "desc": "Công cụ giáo dục tuyệt vời cho các tour du lịch văn hóa và chương trình ngoại khóa."
+        },
+        {
+          "title": "Khuyến khích làm việc nhóm",
+          "desc": "Thúc đẩy giao tiếp, hợp tác và tư duy chiến lược giữa người chơi."
+        }
+      ]
+    },
+    "gallery": {
+      "title": "Khoảnh khắc Đà-Stination",
+      "subtitle": "Trải nghiệm chơi game, sản phẩm và khoảnh khắc văn hóa",
+      "images": [
+        "./assets/s1_gallery_01.jpg",
+        "./assets/s1_gallery_02.jpg",
+        "./assets/s1_gallery_03.jpg",
+        "./assets/s1_gallery_04.jpg",
+        "./assets/s1_gallery_05.jpg",
+        "./assets/s1_gallery_06.jpg"
+      ]
+    }
+  },
+  "slide2": {
+    "title": "Sáu làng nghề truyền thống",
+    "subtitle": "Hành trình qua sáu làng nghề",
+    "description": "Mỗi làng nghề mang một câu chuyện lịch sử và di sản thủ công độc đáo",
+    "villages": [
+      {
+        "id": 1,
+        "name": "Làng chiếu Cẩm Nê",
+        "location": "Thôn Cẩm Nê, xã Hòa Tiến, TP. Đà Nẵng",
+        "summary": "Làng nghề truyền thống tiêu biểu của Đà Nẵng với chiếu dệt từ cây lác, nổi bật kỹ thuật nhuộm từng sợi trước khi dệt.",
+        "history": "Làng chiếu Cẩm Nê là một trong những làng nghề truyền thống tiêu biểu của Đà Nẵng, cách trung tâm thành phố khoảng 14 km về phía tây nam. Nghề dệt chiếu nơi đây được cho là có nguồn gốc từ Hoằng Hóa (Thanh Hóa), theo chân những lưu dân đến Cẩm Nê từ khoảng thế kỷ XV.",
+        "craft": "Chiếu Cẩm Nê được làm từ cây lác, nổi bật với kỹ thuật nhuộm màu từng sợi trước khi dệt, tạo nên hoa văn bền đẹp, bề mặt dày, mát vào mùa hè và ấm vào mùa đông.",
+        "products": "Chiếu hoa Cẩm Nê với nhiều kích thước và hoa văn khác nhau, từ chiếu cưới, chiếu lễ đến chiếu trang trí nghệ thuật.",
+        "culture": "Trải qua nhiều thăng trầm, làng chiếu Cẩm Nê vẫn gìn giữ nghề dệt truyền thống và trở thành một nét văn hóa đặc sắc của Đà Nẵng.",
+        "fun_fact": "Chiếu Cẩm Nê có hơn 20 loại hoa văn truyền thống khác nhau. Nghệ nhân dệt chiếu phải mất 3-5 năm mới thành thạo kỹ thuật tạo hoa văn phức tạp.",
+        "role_in_game": "Trong Đà-Stination, Cẩm Nê là nơi người chơi thu thập nguyên liệu và dệt chiếu hoa — sản phẩm văn hóa có giá trị giao thương.",
+        "ingredients": "Cói • Sợi đay • Thuốc nhuộm • Lạt tre • Nước",
+        "hero_image": "./assets/s2_camne_hero_01.jpg",
+        "ingredients_image": "./assets/s2_camne_ing_02.png"
+      },
+      {
+        "id": 2,
+        "name": "Làng trống Lâm Yên",
+        "location": "Thôn Lâm Yên, xã Vu Gia, TP. Đà Nẵng",
+        "summary": "Làng nghề thủ công truyền thống tiêu biểu của Đà Nẵng với trống chế tác hoàn toàn thủ công, nổi bật kỹ thuật thẩm âm.",
+        "history": "Làng trống Lâm Yên là một trong những làng nghề thủ công truyền thống tiêu biểu của Đà Nẵng. Đầu thế kỷ XVII, ông Phan Công Thiên từ Hải Dương (nay thuộc thành phố Hải Phòng) di cư vào Lâm Yên lập nghiệp và truyền dạy nghề làm trống cho con cháu.",
+        "craft": "Mỗi chiếc trống được chế tác hoàn toàn thủ công qua nhiều công đoạn, đặc biệt là kỹ thuật thẩm âm — bí quyết tạo nên tiếng trống vang, tròn và chuẩn âm. Tang trống thường được làm từ gỗ mít, kết hợp với da trâu để tạo độ bền và âm thanh đặc trưng.",
+        "products": "Trống cái, trống con, trống lễ, trống chèo, và các loại trống truyền thống phục vụ lễ hội và biểu diễn nghệ thuật.",
+        "culture": "Với chất lượng nổi tiếng, sản phẩm của làng được tiêu thụ ở nhiều địa phương trên cả nước, góp phần gìn giữ giá trị văn hóa truyền thống Việt Nam.",
+        "fun_fact": "Một chiếc trống lớn có thể mất tới 1 tháng để hoàn thành. Âm thanh trống phụ thuộc vào độ dày da, kích thước và loại gỗ — bí quyết được truyền từ đời này sang đời khác.",
+        "role_in_game": "Trong Đà-Stination, Lâm Yên là nơi người chơi thu thập gỗ mít và da trâu để chế tác trống — sản phẩm có giá trị văn hóa cao.",
+        "ingredients": "Gỗ mít • Da trâu • Mây • Đinh • Sơn ta",
+        "hero_image": "./assets/s2_lamyen_hero_03.jpg",
+        "ingredients_image": "./assets/s2_lamyen_ing_04.png"
+      },
+      {
+        "id": 3,
+        "name": "Làng đúc đồng Phước Kiều",
+        "location": "Phường Điện Bàn, TP. Đà Nẵng",
+        "summary": "Làng nghề truyền thống tiêu biểu của Đà Nẵng với lịch sử hơn 400 năm, nổi bật bí quyết pha hợp kim và kỹ thuật thẩm âm.",
+        "history": "Làng đúc đồng Phước Kiều là một trong những làng nghề truyền thống tiêu biểu của Đà Nẵng, có lịch sử hơn 400 năm. Đầu thế kỷ XVII, Dương Tiền Hiền từ Thanh Hóa vào truyền dạy nghề đúc đồng, đặt nền móng cho làng nghề phát triển qua nhiều thế hệ.",
+        "craft": "Các sản phẩm của Phước Kiều được chế tác hoàn toàn thủ công, nổi bật với bí quyết pha hợp kim và kỹ thuật thẩm âm, tạo nên tiếng chuông, tiếng chiêng vang, chuẩn và giàu âm sắc.",
+        "products": "Tượng Phật, chuông đồng, cồng chiêng, đồ thờ cúng, nồi đồng, và các sản phẩm mỹ nghệ bằng đồng.",
+        "culture": "Nhờ tay nghề tinh xảo, nhiều nghệ nhân Phước Kiều từng được triều Nguyễn mời ra kinh thành Huế để đúc tiền, vũ khí và đồ dùng cho hoàng cung. Đến nay, làng nghề vẫn gìn giữ những giá trị thủ công truyền thống và góp phần bảo tồn bản sắc văn hóa Việt Nam.",
+        "fun_fact": "Nghệ nhân Phước Kiều có thể đúc tượng đồng cao tới 2 mét. Kỹ thuật đúc đồng được truyền theo dòng họ, mỗi gia đình giữ bí quyết riêng về hợp kim và nhiệt độ nung.",
+        "role_in_game": "Trong Đà-Stination, Phước Kiều là nơi người chơi thu thập quặng đồng và đúc các sản phẩm đồng — vật phẩm có giá trị giao thương cao.",
+        "ingredients": "Đồng đỏ • Thiếc • Đất sét • Sáp ong • Than củi",
+        "hero_image": "./assets/s2_phuockieu_hero_05.jpg",
+        "ingredients_image": "./assets/s2_phuockieu_ing_06.png"
+      },
+      {
+        "id": 4,
+        "name": "Làng lụa Mã Châu",
+        "location": "Phường Nam Phước, TP. Đà Nẵng",
+        "summary": "Làng nghề truyền thống lâu đời của Đà Nẵng với lịch sử hơn 500 năm, nổi tiếng với lụa dệt từ tơ tằm tự nhiên.",
+        "history": "Làng lụa Mã Châu (hay Làng lụa Tằm Tang) là một trong những làng nghề truyền thống lâu đời của Đà Nẵng, có lịch sử hơn 500 năm. Hình thành từ khoảng thế kỷ XV, làng nghề từng là trung tâm dệt lụa nổi tiếng của xứ Quảng và phát triển hưng thịnh dưới thời các chúa Nguyễn.",
+        "craft": "Lụa Mã Châu được dệt từ tơ tằm tự nhiên, nổi bật với chất vải mềm, bền và thoáng mát.",
+        "products": "Lụa Mã Châu nguyên chất, vải lụa may áo dài, khăn lụa, và các sản phẩm thời trang từ tơ tằm.",
+        "culture": "Nhờ chất lượng cao, sản phẩm từng theo các thương nhân đến thương cảng Hội An, góp phần đưa nghề dệt lụa địa phương vươn ra nhiều thị trường. Trải qua nhiều biến động, các nghệ nhân nơi đây vẫn gìn giữ kỹ thuật dệt truyền thống và tiếp tục lan tỏa giá trị của một làng nghề lâu đời.",
+        "fun_fact": "Lụa Mã Châu có hơn 30 màu nhuộm tự nhiên từ cây cỏ. Một tấm lụa cần tới 1.000 con tằm và 2 tuần dệt thủ công.",
+        "role_in_game": "Trong Đà-Stination, Mã Châu là nơi người chơi nuôi tằm, ươm tơ và dệt lụa — sản phẩm xa xỉ có giá trị giao thương cao nhất.",
+        "ingredients": "Kén tằm • Tơ tằm • Thuốc nhuộm • Hồ tinh bột • Nước",
+        "hero_image": "./assets/s2_machau_hero_07.jpg",
+        "ingredients_image": "./assets/s2_machau_ing_08.png"
+      },
+      {
+        "id": 5,
+        "name": "Làng mộc Kim Bồng",
+        "location": "Phường Hội An Tây, TP. Đà Nẵng",
+        "summary": "Làng nghề truyền thống lâu đời của Đà Nẵng với lịch sử hơn 500 năm, nổi bật mộc xây dựng, mộc dân dụng và đóng tàu thuyền.",
+        "history": "Làng mộc Kim Bồng là một trong những làng nghề truyền thống lâu đời của Đà Nẵng, có lịch sử hơn 500 năm. Hình thành từ khoảng thế kỷ XV, nghề mộc Kim Bồng phát triển thành nhiều dòng nghề, nổi bật là mộc xây dựng, mộc dân dụng và đóng tàu thuyền.",
+        "craft": "Nhờ tay nghề tinh xảo, các nghệ nhân Kim Bồng từng tham gia xây dựng nhiều công trình tại phố cổ Hội An và kinh thành Huế, góp phần tạo nên những giá trị kiến trúc đặc sắc còn lưu giữ đến ngày nay. Bên cạnh kỹ thuật chạm khắc gỗ truyền thống, làng còn nổi tiếng với nghề đóng ghe bầu phục vụ hoạt động giao thương trên biển.",
+        "products": "Mộc kiến trúc, mộc dân dụng, ghe bầu, và các tác phẩm chạm khắc gỗ nghệ thuật.",
+        "culture": "Trải qua nhiều thế kỷ, nghề mộc Kim Bồng vẫn là một trong những biểu tượng của nghề thủ công truyền thống miền Trung.",
+        "fun_fact": "Nghệ nhân Kim Bồng từng tham gia xây dựng nhiều công trình tại phố cổ Hội An — Di sản Văn hóa Thế giới được UNESCO công nhận.",
+        "role_in_game": "Trong Đà-Stination, Kim Bồng là nơi người chơi thu thập gỗ và chế tác các sản phẩm mộc — vật phẩm kiến trúc có giá trị cao.",
+        "ingredients": "Gỗ • Tre • Mây • Keo da trâu • Đinh gỗ",
+        "hero_image": "./assets/s2_kimbong_hero_09.jpg",
+        "ingredients_image": "./assets/s2_kimbong_ing_10.png"
+      },
+      {
+        "id": 6,
+        "name": "Làng đan đát Yến Nê",
+        "location": "Xã Hòa Tiến, TP. Đà Nẵng",
+        "summary": "Làng nghề thủ công truyền thống tiêu biểu của Đà Nẵng với tuổi đời hàng trăm năm, nổi bật sản phẩm đan thủ công từ tre và nứa.",
+        "history": "Làng đan đát Yến Nê là một trong những làng nghề thủ công truyền thống tiêu biểu của Đà Nẵng, có tuổi đời hàng trăm năm. Từ những nguyên liệu quen thuộc như tre và nứa, người dân nơi đây khéo léo tạo nên nhiều sản phẩm phục vụ đời sống hằng ngày như rổ, rá, nong, nia, mẹt và thúng.",
+        "craft": "Mỗi sản phẩm đều được đan hoàn toàn thủ công, đòi hỏi sự tỉ mỉ, khéo léo và kinh nghiệm tích lũy qua nhiều thế hệ. Không chỉ đáp ứng nhu cầu sinh hoạt, nghề đan đát Yến Nê còn phản ánh nét đẹp của đời sống nông nghiệp truyền thống và sự sáng tạo của người dân địa phương.",
+        "products": "Rổ, rá, nong, nia, mẹt, thúng và các sản phẩm đan thủ công từ tre nứa.",
+        "culture": "Đến nay, làng nghề vẫn là một trong những giá trị văn hóa đặc sắc của Đà Nẵng.",
+        "fun_fact": "Mỗi sản phẩm đan đát Yến Nê đều được đan hoàn toàn thủ công, đòi hỏi sự tỉ mỉ và kinh nghiệm tích lũy qua nhiều thế hệ.",
+        "role_in_game": "Trong Đà-Stination, Yến Nê là nơi người chơi thu thập tre và nứa để đan các sản phẩm thủ công — vật phẩm phục vụ đời sống.",
+        "ingredients": "Tre • Nứa • Mây • Lạt tre • Thuốc chống mối mọt tự nhiên",
+        "hero_image": "./assets/s2_yenne_hero_11.jpg",
+        "ingredients_image": "./assets/s2_yenne_ing_12.png"
+      }
+    ]
+  },
+  "slide3": {
+    "title": "Đặt Đà-Stination",
+    "subtitle": "Sở hữu board game văn hóa Việt Nam — một hành trình qua sáu làng nghề truyền thống",
+    "description": "Đà-Stination là board game giáo dục hoàn hảo cho gia đình, học sinh và những người yêu văn hóa Việt. Đặt hàng ngay để bắt đầu hành trình khám phá di sản làng nghề truyền thống Đà Nẵng.",
+    "includes": [
+      "Bàn cờ lớn in màu cao cấp",
+      "Hơn 50 thẻ bài và token chơi game",
+      "Brochure luật chơi song ngữ Việt - Anh",
+      "QR song ngữ về sáu làng nghề truyền thống",
+      "Bao bì hộp quà tặng sang trọng"
+    ],
+    "btn_order": "Đặt hàng ngay",
+    "order_link": "https://docs.google.com/forms/d/e/1FAIpQLSc4_IZZZj12s2sIpfswVLIJ4WiujeMX1HsKRkSVFS6pIT3hQA/viewform",
+    "hero_image": "./assets/s3_order_hero_01.jpg",
+    "badge_image": "./assets/s3_order_badge_02.png",
+    "footer_logo": "./assets/s3_footer_logo_03.svg"
+  }
+}

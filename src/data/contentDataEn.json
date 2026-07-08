@@ -1,0 +1,239 @@
+{
+  "general": {
+    "title": "Đà-Stination",
+    "header_logo": "./assets/logo.png",
+    "email": "dastination@gmail.com",
+    "hotline": "0968 932 176",
+    "location": "Da Nang, Vietnam"
+  },
+  "slide1": {
+    "hero": {
+      "subtitle": "Cultural & Educational Board Game",
+      "title_part1": "Collect ",
+      "title_part2": "essence,",
+      "title_part3": "elevate ",
+      "title_part4": "culture.",
+      "description": "Đà-Stination is an educational board game inspired by the traditional craft villages of Da Nang. Players collect materials, craft products, overcome challenges, and explore the history and culture of six famous craft villages.",
+      "btn_explore": "Discover More",
+      "btn_order": "Order Now",
+      "bg_image": "./assets/s1_hero_bg_01.jpg",
+      "mockup_image": "./assets/s1_hero_mockup_02.png"
+    },
+    "about": {
+      "title": "About Đà-Stination",
+      "question": "What is Đà-Stination?",
+      "subtitle": "A cultural journey through a board game",
+      "description1": "Đà-Stination is an educational board game inspired by the traditional craft villages of Da Nang. Through gameplay, players collect materials, craft products, overcome challenges, and learn about the history, culture, and values of six famous traditional craft villages.",
+      "why_title": "Why was the project created?",
+      "why_description": "We created Đà-Stination to preserve and spread the cultural values of traditional craft villages in the Central region, bringing historical stories into an engaging and accessible gaming experience.",
+      "image": "./assets/s1_about_intro_03.jpg",
+      "values": [
+        {
+          "icon": "./assets/s1_value_edu_04.svg",
+          "title": "Educational Value",
+          "desc": "Players learn about the history, geography, and culture of craft villages through interactive gameplay mechanics, encouraging strategic thinking and teamwork."
+        },
+        {
+          "icon": "./assets/s1_value_cult_05.svg",
+          "title": "Cultural Value",
+          "desc": "The game honors Vietnam's traditional crafts, connecting the younger generation with the homeland's thousand-year-old traditions in a natural and inspiring way."
+        },
+        {
+          "icon": "./assets/s1_value_target_06.svg",
+          "title": "Target Audience",
+          "desc": "Suitable for families, students, tourists, and lovers of Vietnamese culture who want to explore heritage through a modern lens."
+        }
+      ]
+    },
+    "box_content": {
+      "title": "Inside the Box",
+      "subtitle": "What's in the board game?",
+      "description": "All the components you need for a complete cultural journey",
+      "groups": [
+        {
+          "title": "Game Board",
+          "items": ["Game Board"]
+        },
+        {
+          "title": "Rulebook & Cards",
+          "items": [
+            "Rulebook Brochure",
+            "Village Cards",
+            "Material Cards",
+            "Power Cards",
+            "Event Cards"
+          ]
+        },
+        {
+          "title": "Accessories & Currency",
+          "items": [
+            "Dice",
+            "Player Tokens",
+            "Money Tokens"
+          ]
+        },
+        {
+          "title": "Items",
+          "items": [
+            "Product Tokens"
+          ]
+        }
+      ],
+      "images": [
+        "./assets/s1_box_grid_07.jpg",
+        "./assets/s1_box_grid_08.png",
+        "./assets/s1_box_grid_09.jpg",
+        "./assets/s1_box_grid_10.jpg"
+      ]
+    },
+    "reasons": {
+      "title": "Why Choose Đà-Stination?",
+      "subtitle": "More than just a game — it's a cultural bridge",
+      "image": "./assets/s1_reason_why_11.jpg",
+      "items": [
+        {
+          "title": "Learn culture through play",
+          "desc": "Explore the history and heritage of traditional craft villages through engaging, memorable, and inspiring gameplay mechanics."
+        },
+        {
+          "title": "Perfect for families & students",
+          "desc": "Simple and flexible rules, suitable for all ages from students to adults."
+        },
+        {
+          "title": "Supports tourism education",
+          "desc": "An excellent educational tool for cultural tours and extracurricular programs."
+        },
+        {
+          "title": "Encourages teamwork",
+          "desc": "Promotes communication, collaboration, and strategic thinking among players."
+        }
+      ]
+    },
+    "gallery": {
+      "title": "Đà-Stination Moments",
+      "subtitle": "Gameplay experiences, products, and cultural moments",
+      "images": [
+        "./assets/s1_gallery_01.jpg",
+        "./assets/s1_gallery_02.jpg",
+        "./assets/s1_gallery_03.jpg",
+        "./assets/s1_gallery_04.jpg",
+        "./assets/s1_gallery_05.jpg",
+        "./assets/s1_gallery_06.jpg"
+      ]
+    }
+  },
+  "slide2": {
+    "title": "Six Traditional Craft Villages",
+    "subtitle": "A journey through six craft villages",
+    "description": "Each craft village carries a unique historical story and craft heritage",
+    "villages": [
+      {
+        "id": 1,
+        "name": "Cam Ne Mat Village",
+        "location": "Cam Ne Village, Hoa Tien Commune, Da Nang",
+        "summary": "A typical traditional craft village in Da Nang with mats woven from sedge, highlighting the technique of dyeing each strand before weaving.",
+        "history": "Cam Ne Mat Village is a typical traditional craft village of Da Nang, about 14 km southwest of the city center. The mat weaving craft here is believed to have originated from Hoang Hoa (Thanh Hoa), following migrants to Cam Ne from around the 15th century.",
+        "craft": "Cam Ne mats are made from sedge, highlighting the technique of dyeing each strand before weaving, creating durable and beautiful patterns, thick surface, cool in summer and warm in winter.",
+        "products": "Cam Ne floral mats with various sizes and patterns, from wedding mats, ceremonial mats to decorative art mats.",
+        "culture": "Through many ups and downs, Cam Ne Mat Village still preserves the traditional weaving craft and becomes a unique cultural feature of Da Nang.",
+        "fun_fact": "Cam Ne mats have more than 20 different traditional patterns. It takes a mat weaver 3-5 years to master the complex pattern-making techniques.",
+        "role_in_game": "In Đà-Stination, Cam Ne is where players collect materials and weave floral mats — a cultural product of trading value.",
+        "ingredients": "Sedge • Jute Fiber • Dye • Bamboo Strips • Water",
+        "hero_image": "./assets/s2_camne_hero_01.jpg",
+        "ingredients_image": "./assets/s2_camne_ing_02.png"
+      },
+      {
+        "id": 2,
+        "name": "Lam Yen Drum Village",
+        "location": "Lam Yen Village, Vu Gia Commune, Da Nang",
+        "summary": "A typical traditional handicraft village in Da Nang with completely handcrafted drums, highlighting the sound aesthetic technique.",
+        "history": "Lam Yen Drum Village is one of the typical traditional handicraft villages of Da Nang. In the early 17th century, Mr. Phan Cong Thien from Hai Duong (now Hai Phong city) migrated to Lam Yen to settle and teach the drum making craft to his descendants.",
+        "craft": "Each drum is completely handcrafted through many stages, especially the sound aesthetic technique — the secret to creating a resonant, round, and standard sound. Drum barrels are usually made from jackfruit wood, combined with buffalo leather to create durability and signature sound.",
+        "products": "Large drums, small drums, ceremonial drums, Cheo drums, and traditional drums serving festivals and artistic performances.",
+        "culture": "With famous quality, the village's products are consumed in many localities nationwide, contributing to preserving traditional Vietnamese cultural values.",
+        "fun_fact": "A large drum can take up to 1 month to complete. The drum sound depends on the leather thickness, size, and wood type — secrets passed down from generation to generation.",
+        "role_in_game": "In Đà-Stination, Lam Yen is where players collect jackfruit wood and buffalo leather to craft drums — a product of high cultural value.",
+        "ingredients": "Jackfruit Wood • Buffalo Leather • Rattan • Nails • Lacquer",
+        "hero_image": "./assets/s2_lamyen_hero_03.jpg",
+        "ingredients_image": "./assets/s2_lamyen_ing_04.png"
+      },
+      {
+        "id": 3,
+        "name": "Phuoc Kieu Bronze Casting Village",
+        "location": "Dien Ban Ward, Da Nang",
+        "summary": "A typical traditional craft village in Da Nang with over 400 years of history, highlighting the secret of alloy blending and sound aesthetic techniques.",
+        "history": "Phuoc Kieu Bronze Casting Village is one of the typical traditional craft villages of Da Nang, with a history of more than 400 years. In the early 17th century, Duong Tien Hien from Thanh Hoa came to teach bronze casting, laying the foundation for the craft village to develop over many generations.",
+        "craft": "Phuoc Kieu products are completely handcrafted, highlighting the secret of alloy blending and sound aesthetic techniques, creating resonant, standard, and richly toned bell and gong sounds.",
+        "products": "Buddha statues, bronze bells, gongs, worshiping items, bronze pots, and fine art bronze products.",
+        "culture": "Thanks to exquisite craftsmanship, many Phuoc Kieu artisans were invited by the Nguyen Dynasty to the Hue capital to cast coins, weapons, and utensils for the royal palace. To this day, the craft village still preserves traditional handicraft values and contributes to conserving Vietnamese cultural identity.",
+        "fun_fact": "Phuoc Kieu artisans can cast bronze statues up to 2 meters high. The bronze casting technique is passed down through families, each holding their own secret about alloys and firing temperatures.",
+        "role_in_game": "In Đà-Stination, Phuoc Kieu is where players collect copper ore and cast bronze products — items of high trading value.",
+        "ingredients": "Red Copper • Tin • Clay • Beeswax • Charcoal",
+        "hero_image": "./assets/s2_phuockieu_hero_05.jpg",
+        "ingredients_image": "./assets/s2_phuockieu_ing_06.png"
+      },
+      {
+        "id": 4,
+        "name": "Ma Chau Silk Village",
+        "location": "Nam Phuoc Ward, Da Nang",
+        "summary": "A long-standing traditional craft village in Da Nang with over 500 years of history, famous for silk woven from natural silkworms.",
+        "history": "Ma Chau Silk Village (or Tam Tang Silk Village) is one of the oldest traditional craft villages in Da Nang, with a history of more than 500 years. Formed around the 15th century, the craft village was once the famous silk weaving center of the Quang region and flourished under the Nguyen Lords.",
+        "craft": "Ma Chau silk is woven from natural silkworms, highlighting soft, durable, and breathable fabrics.",
+        "products": "Pure Ma Chau silk, silk fabrics for Ao Dai, silk scarves, and fashion products from silk.",
+        "culture": "Thanks to high quality, products once followed merchants to the Hoi An trading port, contributing to bringing the local silk weaving craft to many markets. Despite many upheavals, the artisans here still preserve traditional weaving techniques and continue to spread the value of a long-standing craft village.",
+        "fun_fact": "Ma Chau silk has over 30 natural dye colors from plants. One piece of silk requires up to 1,000 silkworms and 2 weeks of hand weaving.",
+        "role_in_game": "In Đà-Stination, Ma Chau is where players raise silkworms, reel silk, and weave silk — luxury products with the highest trading value.",
+        "ingredients": "Silkworm Cocoons • Silk Threads • Dye • Starch Paste • Water",
+        "hero_image": "./assets/s2_machau_hero_07.jpg",
+        "ingredients_image": "./assets/s2_machau_ing_08.png"
+      },
+      {
+        "id": 5,
+        "name": "Kim Bong Carpentry Village",
+        "location": "Hoi An Tay Ward, Da Nang",
+        "summary": "A long-standing traditional craft village in Da Nang with over 500 years of history, highlighting architectural carpentry, civil carpentry, and shipbuilding.",
+        "history": "Kim Bong Carpentry Village is one of the oldest traditional craft villages in Da Nang, with a history of over 500 years. Formed around the 15th century, Kim Bong carpentry developed into many lineages, highlighting architectural carpentry, civil carpentry, and shipbuilding.",
+        "craft": "Thanks to exquisite craftsmanship, Kim Bong artisans participated in building many architectural works in Hoi An ancient town and Hue capital, contributing to creating unique architectural values preserved to this day. Besides traditional wood carving techniques, the village is also famous for building Ghe Bau (traditional boats) serving maritime trading activities.",
+        "products": "Architectural woodwork, civil woodwork, Ghe Bau boats, and art wood carving works.",
+        "culture": "Over many centuries, Kim Bong carpentry remains one of the symbols of traditional handicrafts in the Central region.",
+        "fun_fact": "Kim Bong artisans participated in building many architectural works in Hoi An ancient town — a UNESCO World Cultural Heritage site.",
+        "role_in_game": "In Đà-Stination, Kim Bong is where players collect wood and craft wooden products — architectural items of high value.",
+        "ingredients": "Wood • Bamboo • Rattan • Buffalo Hide Glue • Wooden Nails",
+        "hero_image": "./assets/s2_kimbong_hero_09.jpg",
+        "ingredients_image": "./assets/s2_kimbong_ing_10.png"
+      },
+      {
+        "id": 6,
+        "name": "Yen Ne Bamboo Weaving Village",
+        "location": "Hoa Tien Commune, Da Nang",
+        "summary": "A typical traditional handicraft village in Da Nang with hundreds of years of age, highlighting handcrafted woven products from bamboo.",
+        "history": "Yen Ne Bamboo Weaving Village is one of the typical traditional handicraft villages in Da Nang, with hundreds of years of history. From familiar materials like bamboo, the locals skillfully create many products serving daily life such as baskets, sieves, winnowing baskets, and flat baskets.",
+        "craft": "Each product is completely hand-woven, requiring meticulousness, dexterity, and experience accumulated over many generations. Not only meeting daily needs, Yen Ne bamboo weaving also reflects the beauty of traditional agricultural life and the creativity of local people.",
+        "products": "Baskets, sieves, winnowing baskets, flat baskets, and hand-woven products from bamboo.",
+        "culture": "To this day, the craft village remains one of the unique cultural values of Da Nang.",
+        "fun_fact": "Every Yen Ne woven product is completely handcrafted, requiring meticulousness and experience accumulated over many generations.",
+        "role_in_game": "In Đà-Stination, Yen Ne is where players collect bamboo to weave handicraft products — items serving daily life.",
+        "ingredients": "Bamboo • Rattan • Bamboo Strips • Natural Anti-termite Potion",
+        "hero_image": "./assets/s2_yenne_hero_11.jpg",
+        "ingredients_image": "./assets/s2_yenne_ing_12.png"
+      }
+    ]
+  },
+  "slide3": {
+    "title": "Order Đà-Stination",
+    "subtitle": "Own a Vietnamese cultural board game — a journey through six traditional craft villages",
+    "description": "Đà-Stination is the perfect educational board game for families, students, and lovers of Vietnamese culture. Order now to begin your journey exploring the heritage of Da Nang's traditional craft villages.",
+    "includes": [
+      "Premium color-printed large game board",
+      "Over 50 game cards and tokens",
+      "Bilingual Vietnamese-English Game Rules Brochure",
+      "Bilingual QR codes for six traditional craft villages",
+      "Luxury gift box packaging"
+    ],
+    "btn_order": "Order Now",
+    "order_link": "https://docs.google.com/forms/d/e/1FAIpQLSc4_IZZZj12s2sIpfswVLIJ4WiujeMX1HsKRkSVFS6pIT3hQA/viewform",
+    "hero_image": "./assets/s3_order_hero_01.jpg",
+    "badge_image": "./assets/s3_order_badge_02.png",
+    "footer_logo": "./assets/s3_footer_logo_03.svg"
+  }
+}
